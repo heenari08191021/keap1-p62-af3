@@ -1,0 +1,4 @@
+condition,n_models,ipTM_mean,ipTM_sd,PAEmin_AtoB_model0,PAEmin_BtoA_model0,dist_Arg380_A,dist_Arg415_A,dist_Arg483_A
+NRF2 ETGE,5,0.91,0.0,1.16,1.21,2.69,2.46,3.18
+p62 WT,5,0.814,0.005,1.98,2.46,8.59,3.0,5.07
+p62 pS349,5,0.898,0.004,1.07,1.15,8.69,2.34,2.6

@@ -1,0 +1,4 @@
+condition,mean_5models,sd,mean_model0,min_model0,max_model0
+NRF2 ETGE,80.8,0.28,80.83,40.04,96.94
+p62 WT,68.77,0.27,69.24,32.19,89.73
+p62 pS349,75.48,0.21,75.47,35.26,97.52
